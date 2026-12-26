@@ -1,2 +1,11 @@
-# misaka-lab
-My personal AI lab. Exploring how AI extends individual capabilities through intelligent agents, automation, infrastructure, design, and creative experiments.
+# 御坂实验室
+
+有了人工智能，一个人能走多远？
+
+我从前端开发出发，开始给智能助手搭建长期记忆，和它一起迁移服务器，在自己的电脑上生成图像，也尝试把审美变成可以复用的设计规则。
+
+这里展示这些尝试做出了什么、哪些地方还不够好，以及我从中学会了什么。偶尔也会写些随笔。
+
+## 语言约定
+
+仓库简介、项目文档、设计小样和网站内容统一使用简体中文，包括页面标题、导航、动效中的文字、交互提示、无障碍说明和分享摘要。仓库地址、代码标识符和命令保留原样。
