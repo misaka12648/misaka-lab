@@ -1,0 +1,146 @@
+[
+  {
+    "id": "memory",
+    "name": "长期记忆",
+    "planets": [
+      {
+        "id": "memory-1",
+        "name": "记忆初探",
+        "title": "让助手记住上一次"
+      },
+      {
+        "id": "memory-2",
+        "name": "记忆筛选",
+        "title": "哪些信息值得长期保存"
+      },
+      {
+        "id": "memory-3",
+        "name": "跨会话排障",
+        "title": "换个会话继续排障"
+      },
+      {
+        "id": "memory-4",
+        "name": "记忆修正",
+        "title": "如何修正过期记忆"
+      },
+      {
+        "id": "memory-5",
+        "name": "云端记忆",
+        "title": "把记忆库搬到云端"
+      },
+      {
+        "id": "memory-6",
+        "name": "召回边界",
+        "title": "记忆召回的边界"
+      }
+    ]
+  },
+  {
+    "id": "local",
+    "name": "本地生成",
+    "planets": [
+      {
+        "id": "local-1",
+        "name": "本地画室",
+        "title": "把画室搬进电脑"
+      },
+      {
+        "id": "local-2",
+        "name": "文字生图",
+        "title": "从文字生成第一张图"
+      },
+      {
+        "id": "local-3",
+        "name": "节点工作流",
+        "title": "拆开一条生成流程"
+      },
+      {
+        "id": "local-4",
+        "name": "风格切换",
+        "title": "切换写实与插画风格"
+      },
+      {
+        "id": "local-5",
+        "name": "显存取舍",
+        "title": "显存不够时怎么取舍"
+      },
+      {
+        "id": "local-6",
+        "name": "参数复用",
+        "title": "复用满意的生成参数"
+      }
+    ]
+  },
+  {
+    "id": "ops",
+    "name": "智能运维",
+    "planets": [
+      {
+        "id": "ops-1",
+        "name": "博客迁移",
+        "title": "给旧博客搬家"
+      },
+      {
+        "id": "ops-2",
+        "name": "域名解析",
+        "title": "核对域名解析"
+      },
+      {
+        "id": "ops-3",
+        "name": "证书续期",
+        "title": "证书自动续期"
+      },
+      {
+        "id": "ops-4",
+        "name": "文件校验",
+        "title": "核验迁移后的文件"
+      },
+      {
+        "id": "ops-5",
+        "name": "服务回退",
+        "title": "给服务留一条退路"
+      },
+      {
+        "id": "ops-6",
+        "name": "故障追踪",
+        "title": "排查间歇性故障"
+      }
+    ]
+  },
+  {
+    "id": "design",
+    "name": "设计体系",
+    "planets": [
+      {
+        "id": "design-1",
+        "name": "设计规则",
+        "title": "让审美有迹可循"
+      },
+      {
+        "id": "design-2",
+        "name": "中文留白",
+        "title": "中文标题的留白"
+      },
+      {
+        "id": "design-3",
+        "name": "深色界面",
+        "title": "深色界面的亮度"
+      },
+      {
+        "id": "design-4",
+        "name": "行星导航",
+        "title": "让行星成为导航"
+      },
+      {
+        "id": "design-5",
+        "name": "触屏手势",
+        "title": "为触屏调整手势"
+      },
+      {
+        "id": "design-6",
+        "name": "转场节奏",
+        "title": "控制转场的节奏"
+      }
+    ]
+  }
+]

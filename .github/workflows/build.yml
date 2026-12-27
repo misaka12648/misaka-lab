@@ -1,0 +1,42 @@
+name: 构建御坂实验室
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - uses: actions/setup-go@v6
+        with:
+          go-version-file: backend/go.mod
+          cache-dependency-path: backend/go.sum
+      - name: 测试及构建接口
+        working-directory: backend
+        env:
+          CGO_ENABLED: '0'
+        run: |
+          go test ./...
+          go vet ./...
+          go build -trimpath -o bin/misaka-api .
+      - name: 测试及构建星图
+        working-directory: frontend
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
+        run: |
+          npm ci
+          npm test
+          npm run build
+      - name: 校验部署配置并打包
+        run: |
+          docker compose -f deploy/compose.yaml config --quiet
+          python3 -c "from release import package_linux; package_linux('misaka-lab-linux-amd64.tar.gz')"
+      - uses: actions/upload-artifact@v6
+        with:
+          name: misaka-lab-linux-amd64
+          path: misaka-lab-linux-amd64.tar.gz
